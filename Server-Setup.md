@@ -13,7 +13,7 @@ We recommend using our [Akliz Affiliate LInk](https://www.akliz.net/crafttoexile
 1. Download the server files.
 1. Extract the contents of the server files into a folder.
 1. If you're on Windows, run the 'start server.bat'. If you're on Linux or Mac, you can either create an .sh or .command file to run similar commands as the .bat (recommended), or you can run the forge.jar (not recommended). For more instructions on how to create an .sh or .command file, see [here](https://docs.spongepowered.org/5.1.0/en/server/getting-started/launch-script.html). I recommend using the arguments included in the .bat file.
-1. You need Java 17 64 bit installed, if you have multiple java installations either uninstall all the ones that arent java 8 OR:
+1. You need Java 17 64 bit JDK installed, if you have multiple java installations either uninstall all the ones that arent java 8 OR:
 right click on the .bat, click edit, and in the beginning where it says "java", you will replace that with the directory of the Java version you want. For example, "C:\Program Files\Java\jdk-17\bin\java.exe"
 
 # Hosting A Server Through Akliz/Other Server Hosting
