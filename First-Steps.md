@@ -15,11 +15,11 @@
 1. Every level, you gain a talent and stat point. Every 20th level you will gain an Ascension point.
 
 # Important Keybinds
-G = Mine & Slash Hub  
-H = MineMenu, pre-configured with common menus you'll be accessing  
-Z = Zoom  
-U = Quests  
-M = Map  
-N = New Waypoint  
-Y = FindMe, hover over an item in your inventory and push Y. If any of that item are in nearby chests, the chests will be highlighted.
-Caps Lock = Spellbar Switch  
+* G = Mine & Slash Hub  
+* H = MineMenu, pre-configured with common menus you'll be accessing  
+* Z = Zoom  
+* U = Quests  
+* M = Map  
+* N = New Waypoint  
+* Y = FindMe, hover over an item in your inventory and push Y. If any of that item are in nearby chests, the chests will be highlighted.
+* Caps Lock = Spellbar Switch  
