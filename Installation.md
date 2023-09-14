@@ -1,3 +1,8 @@
+# Java Arguments
+Use these Java arguments to get better performance/garbage collector efficiency. You'll find where paste it in the settings of your launcher. Copy/paste this after the already existing Java arguments:
+
+>  -XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
+
 # Installing with CurseForge
 
 1. Download and install [CurseForge here](https://curseforge.overwolf.com/).
