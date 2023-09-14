@@ -9,12 +9,11 @@
 
 ## Starting Out
 * [First Steps](https://github.com/mahjerion/Craft-to-Exile-2/wiki/First-Steps)
-* Crafting Equipment
 * Traversing Dimensions
 * Example Character Builds
 
 ## Mine & Slash
-* Equipment
+* [Equipment](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Equipment)
 * Skill Gems
 * Talents
 * Ascensions
