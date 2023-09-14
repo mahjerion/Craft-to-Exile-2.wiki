@@ -8,8 +8,7 @@
 * [Known Issues](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Known-Issues)
 
 ## Starting Out
-* First Steps
-* Homestead
+* [First Steps](https://github.com/mahjerion/Craft-to-Exile-2/wiki/First-Steps)
 * Crafting Equipment
 * Traversing Dimensions
 * Example Character Builds
