@@ -3,7 +3,7 @@
 ## Installation & Support
 * [Installation](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Installation)
 * [Server Setup](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Server-Setup)
-* [Troubleshooting & FPS](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Troubleshooting-&-Performance)
+* [Troubleshooting & Performance](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Troubleshooting-&-Performance)
 * Shaders
 * Known Issues
 
