@@ -9,7 +9,7 @@
 
 ## Starting Out
 * [First Steps](https://github.com/mahjerion/Craft-to-Exile-2/wiki/First-Steps)
-* Traversing Dimensions
+* [Traversing Dimensions](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Traversing-Dimensions)
 * Example Character Builds
 
 ## Mine & Slash
