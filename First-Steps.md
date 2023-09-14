@@ -1,7 +1,7 @@
 # Settings
 * Default world generation is preferred.  
 * Bonus chest might ease early game difficulty.  
-* Difficulty will affect all mob stats significantly.  
+* Difficulty will affect all mob stats significantly but will not affect Exp gain.  
 
 # What To Do First
 1. Equip your Wallet by clicking the small circle in the upper right of where your avatar is in the inventory. This is the Curios menu.
