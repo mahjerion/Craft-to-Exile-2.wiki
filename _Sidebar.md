@@ -1,7 +1,7 @@
 # Home
 
 ## Installation & Support
-* Installation
+* [Installation](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Installation)
 * Server Setup
 * Troubleshooting & FPS
 * Shaders
