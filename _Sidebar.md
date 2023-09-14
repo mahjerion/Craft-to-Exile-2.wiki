@@ -1,4 +1,4 @@
-# Home
+# [Home](https://github.com/mahjerion/Craft-to-Exile-2/wiki)
 
 ## Installation & Support
 * [Installation](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Installation)
