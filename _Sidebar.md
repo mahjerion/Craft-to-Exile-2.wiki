@@ -4,7 +4,7 @@
 * [Installation](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Installation)
 * [Server Setup](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Server-Setup)
 * [Troubleshooting & Performance](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Troubleshooting-&-Performance)
-* Shaders
+* [Shaders](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Shaders)
 * Known Issues
 
 ## Starting Out
