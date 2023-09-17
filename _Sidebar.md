@@ -23,13 +23,6 @@
 * Stations
 * Professions
 
-## Systems (rename this)
-* Minecolonies
-* Refined Storage
-* Flan
-* Create
-* Lightman's Currency
-
 
 
 
