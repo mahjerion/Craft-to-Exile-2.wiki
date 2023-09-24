@@ -26,6 +26,6 @@
 * M = Map  
 * N = New Waypoint  
 * Y = FindMe, hover over an item in your inventory and push Y. If any of that item are in nearby chests, the chests will be highlighted.
-* Caps Lock = Spellbar Switch  
+* Caps Lock = Switch Spellbar  
 * ` = Ultiminer/Veinminer
 * Shift + T = Hover over item and press to showcase item in chat
