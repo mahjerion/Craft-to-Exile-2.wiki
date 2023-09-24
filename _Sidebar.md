@@ -10,18 +10,15 @@
 ## Starting Out
 * [First Steps](https://github.com/mahjerion/Craft-to-Exile-2/wiki/First-Steps)
 * [Traversing Dimensions](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Traversing-Dimensions)
-* [Character Builds](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Character-Building)
 
 ## Mine & Slash
+* Introduction 
 * [Equipment](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Equipment)
-* Skill Gems
-* Talents
-* Ascensions
-* Summoning
 * Resources
-* Maps (Item)
 * Stations
 * Professions
+* Maps (Item)
+* [Character Builds](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Character-Building)
 
 
 
