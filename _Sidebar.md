@@ -12,9 +12,9 @@
 * [Traversing Dimensions](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Traversing-Dimensions)
 
 ## Mine & Slash
-* Introduction 
+* [Introduction](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Introduction)
 * [Equipment](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Equipment)
-* Resources
+* Currencies
 * Stations
 * Professions
 * Maps (Item)
