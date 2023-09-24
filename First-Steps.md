@@ -11,6 +11,12 @@
 1. If you're playing on a public server, use the Gold Hoe to make a Flan claim to protect your stuff. On the Official Server, your claim will be deleted if it is inactive for 90 days.
 1. Follow the Act 1 quests and read everything. All the information you need is in-game in quests. 
 
+# Basic Storage
+Here's a basic storage setup you can use. Remember to upgrade your basic chests to Sophisticated Storage chests using the Basic Tier Upgrade. Then use Basic to Iron Tier Upgrade.   
+The purple Greater Crystal chest is for any profession related items such as Spiritual Ores.
+ 
+![2023-09-23_20 25 37](https://github.com/mahjerion/Craft-to-Exile-2/assets/80659327/c1b4eaff-53ba-4d84-85ea-5a5d3349cad0)
+
 # Important Keybinds
 * G = Mine & Slash Hub  
 * H = MineMenu, pre-configured with common menus you'll be accessing  
