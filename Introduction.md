@@ -37,16 +37,28 @@ Weapons:
 
 Armors: 
 -Plate Armor
+
+
 -Leather Armor
+
+
 -Cloth Armor 
 
 Offhands:
 -Shield
+
+
 -Totem
+
+
 -Tome
+
+
 
 Jewelry:
 -Necklace
+
+
 -Ring
 
 
