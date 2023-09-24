@@ -16,7 +16,7 @@
 * [Equipment](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Equipment)
 * [Currencies](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Currencies)
 * [Stations](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Stations)
-* Professions
+* [Professions](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Professions)
 * Maps (Item)
 * [Character Builds](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Character-Building)
 
