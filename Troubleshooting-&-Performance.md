@@ -6,6 +6,7 @@ Before asking for help in Discord, try these:
 * Set RAM allocation to 6-8gb
 * Ensure modpack is up to date
 * Set Forge version to absolute latest
+* Check your FPS Reducer (default key: End) to see if it's redcucing FPS when not needed
 * If you're getting bad performance, check [here](https://www.reddit.com/r/feedthebeast/comments/wy2s4b/the_ultimate_updated_guide_on_increasing_fps_and/), [here](https://github.com/wanderingbonzi/minecraft-performance-guide), and [here](https://old.reddit.com/r/Minecraft/wiki/1_20_faq#wiki_downloading_and_running_the_game).
 
 ## I keep getting "incomplete set of tags received from server" or "failed to synchronize registry data from server, closing connection" when trying to join a server.
