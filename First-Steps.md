@@ -25,6 +25,7 @@
 * U = Quests  
 * M = Map  
 * N = New Waypoint  
+* I = Toggle Magnet 
 * Y = FindMe, hover over an item in your inventory and push Y. If any of that item are in nearby chests, the chests will be highlighted.
 * Caps Lock = Switch Spellbar  
 * ` = Ultiminer/Veinminer
