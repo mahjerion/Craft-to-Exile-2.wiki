@@ -2,7 +2,7 @@ Please submit any bug reports to the [Discord](https://discord.gg/cJS6ZHs).
 
 | Date | Server/Client | Issue | Temporary Solution
 | ----------- | --------- | ------------ | ------------ |
-| 10/4/23 | Both | Ender Dragon is invincible. | Use vanila methods for now.
+| 10/4/23 | Both | Ender Dragon is invincible to M&S damage. | Use vanila methods for now.
 | 10/4/23 | Both | Some quest rewards won't show their name. | Press R or U to view the item in JEI to see name.
 | 10/4/23 | Client | IPN Config Button is hidden behind the FTB set time buttons for opped players. | Can still click, just hard to see.
 | 10/4/23 | Both | When tamed, Warped Toads are invincible. | Should be disabled, but if they still appear you can /kill @e[type=alexsmobs:warped_toad] it.
