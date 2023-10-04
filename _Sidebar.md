@@ -13,12 +13,7 @@
 
 ## Mine & Slash
 * [Introduction](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Introduction)
-* [Equipment](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Equipment)
-* [Currencies](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Currencies)
-* [Stations](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Stations)
-* [Professions](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Professions)
-* [Adventure Maps](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Adventure-Maps)
-* [Character Builds](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Character-Building)
+
 
 
 
