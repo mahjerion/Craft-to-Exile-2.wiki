@@ -1,1 +1,0 @@
-stuff, what each one does, bonuses, related items, 
