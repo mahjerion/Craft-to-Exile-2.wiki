@@ -3,4 +3,11 @@ Please submit any bug reports to the [Discord](https://discord.gg/cJS6ZHs).
 | Date | Server/Client | Issue | Temporary Solution
 | ----------- | --------- | ------------ | ------------ |
 | 10/4/23 | Both | Ender Dragon is invincible. | Use vanila methods for now.
-| 10/44/23 | Both | Some quest rewards won't show their name. | Press R or U to view the item in JEI to see name.
+| 10/4/23 | Both | Some quest rewards won't show their name. | Press R or U to view the item in JEI to see name.
+| 10/4/23 | Both | IPN Config Button is hidden behind the FTB set time buttons for opped players. | Can still click, just hard to see.
+| 10/4/23 | Both | When tamed, Warped Toads are invincible. | Should be disabled, but if they still appear you can /kill @e[type=alexsmobs:warped_toad] it.
+| 10/4/23 | Both | Magnets and lootbeams will magnetize/show damage numbers and "mmorpg:invisible_items" | Ignore it for now.
+| 10/4/23 | Both | Ender dragon boss frame stays after its dead across dims and even after relog. | If opped, type, /bossbar remove fe:ender_dragon.
+| 10/4/23 | Both | Shared waypoints default to being in the mirror overworld | When grabbing a shared waypoint, manually set it to overworld instead.
+| 10/4/23 | Both | Lunchboxes aren't in JEI | They're still craftable, just a visual bug.
+
