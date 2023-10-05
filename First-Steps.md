@@ -1,9 +1,9 @@
-# World Generation Settings
+## World Generation Settings
 * Default world generation is preferred.  
 * Bonus chest might ease early game difficulty.  
 * Difficulty will affect all mob stats significantly but will not affect Experience gain.  
 
-# What To Do First
+## What To Do First
 1. Push U and finish the prologue chapter to get your starter gear. Read everything.
 1. Assign stat points, talent points, and equip your skill gems and armor.
 1. If you're playing with friends, make a /mine_and_slash teams to share buffs/Exp and an FTB Teams party to share quest progression.
@@ -11,7 +11,7 @@
 1. If you're playing on a public server, use the Gold Hoe to make a Flan claim to protect your stuff. On the Official Server, your claim will be deleted if it is inactive for 90 days.
 1. Follow the Act 1 quests and read everything. All the information you need is in-game in quests. 
 
-# Important Keybinds
+## Important Keybinds
 * G = Mine & Slash Hub  
 * H = MineMenu, pre-configured with common menus you'll be accessing  
 * Z = Zoom  
