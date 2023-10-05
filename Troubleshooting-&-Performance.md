@@ -21,7 +21,6 @@ You can remove the following mods to improve client-side performance (delete the
 * footprintparticle
 * Hightlighter <-- new items in inventory will be highlighted
 * highlight <-- selection highlight around blocks is more smooth
-* invhud
 * ItemPhysicLite
 * LegendaryTooltips
 * lootbeams
