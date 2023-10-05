@@ -18,7 +18,7 @@ right click on the .bat, click edit, and in the beginning where it says "java", 
 
 ## Hosting A Server Through Akliz/Other Server Hosting
 
-1. If you're hosting with Akliz, there's actually a short [video](https://www.youtube.com/watch?v=JAEH3_-QoJk&feature=emb_title)that shows you how to get started. It should be quite similar on other hosting sites that have automatic modpack setup features.
+1. If you're hosting with Akliz, there's actually a short [video](https://www.youtube.com/watch?v=JAEH3_-QoJk&feature=emb_title) that shows you how to get started. It should be quite similar on other hosting sites that have automatic modpack setup features.
 1. If you're looking to setup manually, or would like to configure some of your settings on the server, you will need [FileZilla](https://filezilla-project.org/) or [WinSCP](https://winscp.net/eng/index.php) to FTP into the server and manage files.
 1. Once you have FileZilla or WinSCP, find the FTP login information in your server panel. 
 1. Connect to your server through your FTP client. Instructions to do this should be where you found your server's FTP information/and you will see the contents of your server.
