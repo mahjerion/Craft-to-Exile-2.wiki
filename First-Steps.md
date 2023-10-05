@@ -1,7 +1,7 @@
 # World Generation Settings
 * Default world generation is preferred.  
 * Bonus chest might ease early game difficulty.  
-* Difficulty will affect all mob stats significantly but will not affect Exp gain.  
+* Difficulty will affect all mob stats significantly but will not affect Experience gain.  
 
 # What To Do First
 1. Push U and finish the prologue chapter to get your starter gear. Read everything.
