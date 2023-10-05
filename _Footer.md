@@ -1,0 +1,1 @@
+The wiki is a **WIP**. Feel free to drop by my [Discord](https://discord.gg/cJS6ZHs) and give any suggestions!
