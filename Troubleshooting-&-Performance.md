@@ -11,6 +11,3 @@ Before asking for help in Discord, try these:
 ### I keep getting "incomplete set of tags received from server" or "failed to synchronize registry data from server, closing connection" when trying to join a server.
 Your server and client are out of date or have mismatched mods. Update/repair both. Ensure you haven't made any Jar file edits on either side.
 
-### I keep getting timed out when I join a server.
-Install [Longer Login Times](https://www.curseforge.com/minecraft/mc-mods/longer-login-times).
-
