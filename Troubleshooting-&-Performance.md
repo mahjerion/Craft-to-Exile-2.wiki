@@ -12,7 +12,15 @@ Before asking for help in Discord, try these:
 Your server and client are out of date or have mismatched mods. Update/repair both. Ensure you haven't made any Jar file edits on either side.
 
 ## Improving Client Performance (CTE2-Lite)
-You can remove the following mods to improve client-side performance (delete the .jar in the mods folder). They will not impact your ability to join CTE2 servers and removing them will have minimal to no impact on gameplay. _Italicized mods may be more impactful on performance_, and removing them can be prioritized if you are facing issues.
+
+### Java Arguments & RAM
+Use these Java arguments to get better performance/garbage collector efficiency. You'll find where paste it in the settings of your launcher. Copy/paste this after the already existing Java arguments:
+
+>  -XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
+
+We recommend allocating 4-8 GB of RAM. If you've noticing any performance issues, up your ram to 8 and ensure you're using the Java Arguments.
+
+You can also remove the following mods to improve client-side performance (delete the .jar in the mods folder). They will not impact your ability to join CTE2 servers and removing them will have minimal to no impact on gameplay. _Italicized mods may be more impactful on performance_, and removing them can be prioritized if you are facing issues.
 
 * 3dskinlayers
 * _AmbientSounds_
