@@ -10,7 +10,6 @@
 ### Starting Out
 * [First Steps](https://github.com/mahjerion/Craft-to-Exile-2/wiki/First-Steps)
 * [Traversing Dimensions](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Traversing-Dimensions)
-* [Mine & Slash](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Mine-&-Slash)
 
 
 
