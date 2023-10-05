@@ -4,7 +4,6 @@ Craft to Exile 2's quest Campaign can be split into Acts, where each one corresp
 | ----------- | --------- | ------------ |
 | I | 1-15 | Overworld |
 | ~ | 15-50 | Overworld Mirror |
-| II | 10-30 | Nether |
-| III | 25-40 | The Undergarden |
-| IIII | 35-50 | The End |
-| V | 45-60 | The Otherside |
+| II | 10-30 | The Nether |
+| III | 25-40 | Undergarden |
+| IV | 35-50 | The End + The Otherside |
