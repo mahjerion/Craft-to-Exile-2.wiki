@@ -16,6 +16,7 @@ You can remove the following mods to improve client-side performance (delete the
 
 * 3dskinlayers
 * _AmbientSounds_
+* EnhancedVisuals
 * _Fallingleaves_
 * _farsight_
 * footprintparticle
