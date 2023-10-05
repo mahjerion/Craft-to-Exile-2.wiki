@@ -11,3 +11,23 @@ Before asking for help in Discord, try these:
 ### I keep getting "incomplete set of tags received from server" or "failed to synchronize registry data from server, closing connection" when trying to join a server.
 Your server and client are out of date or have mismatched mods. Update/repair both. Ensure you haven't made any Jar file edits on either side.
 
+## Improving Client Performance (CTE2-Lite)
+You can remove the following mods to improve client-side performance (delete the .jar in the mods folder). They will not impact your ability to join CTE2 servers and removing them will have minimal to no impact on gameplay. **Bolded mods may be more impactful on performance**, and removing them can be prioritized if you are facing issues.
+
+* 3dskinlayers
+* **AmbientSounds**
+* **Fallingleaves**
+* **farsight**
+* footprintparticle
+* Hightlighter <-- new items in inventory will be highlighted
+* highlight <-- selection highlight around blocks is more smooth
+* invhud
+* ItemPhysicLite
+* LegendaryTooltips
+* lootbeams
+* NoFog
+* PickUpNotifier
+* **Reblured**
+* seasonhud
+* **soundphysics**
+
