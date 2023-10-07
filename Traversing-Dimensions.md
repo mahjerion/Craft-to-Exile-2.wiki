@@ -1,4 +1,4 @@
-Craft to Exile 2's quest Campaign can be split into Acts, where each one corresponds with a dimension.
+Craft to Exile 2's Campaign can be split into Acts, where each one corresponds with a dimension. Level of mobs in each dimension, except maps, scale to your level.
 
 | Act | Recommended Level Range | Dimension | 
 | ----------- | --------- | ------------ |
