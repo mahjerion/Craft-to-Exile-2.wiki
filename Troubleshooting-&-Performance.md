@@ -27,20 +27,20 @@ To disable the watchdog: Open your server.properties and change max-tick-time to
 
 You can also remove the following mods to improve client-side performance (delete the .jar in the mods folder). They will not impact your ability to join CTE2 servers and removing them will have minimal to no impact on gameplay. _Italicized mods may be more impactful on performance_, and removing them can be prioritized if you are facing issues.
 
-* 3dskinlayers
+* 3D Skin Layers
 * _AmbientSounds_
 * EnhancedVisuals
 * _Fallingleaves_
-* _farsight_
-* footprintparticle
+* _Farsight_
+* Footprintparticle
 * Hightlighter <-- new items in inventory will be highlighted
-* highlight <-- selection highlight around blocks is more smooth
+* Highlight <-- selection highlight around blocks is more smooth
 * ItemPhysicLite
 * LegendaryTooltips
-* lootbeams
+* Lootbeams
 * NoFog
 * PickUpNotifier
 * _Reblured_
-* seasonhud
-* _soundphysics_
+* Seasonhud
+* _Soundphysics_
 
