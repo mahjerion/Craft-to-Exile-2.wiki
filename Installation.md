@@ -1,7 +1,7 @@
-_**Note: For any launcher you will need a valid Mojang Minecraft account. No support for cracked launchers.**_
+_**Note: For any launcher you will need a valid Minecraft account. No support for cracked launchers.**_
 
 ## Java Arguments & RAM
-Use these Java arguments to get better performance/garbage collector efficiency. You'll find where paste it in the settings of your launcher. Copy/paste this after the already existing Java arguments:
+Use these Java arguments to get better performance/garbage collector efficiency. Paste this after the already existing Java arguments:
 
 >  -XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
 
@@ -30,6 +30,13 @@ We recommend allocating 4-8 GB of RAM. If you've noticing any performance issues
 <p align="center">
 <img width=25% height=25% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gdinstallinstructionsfixed.png">
 </p>
+
+## Installing with ATLauncher
+1. Download and install [ATLauncher here](https://atlauncher.com/).
+1. When opening the launcher, login to your Minecraft account at the bottom of the window.
+1. Click "Packs" on the left side, click Curseforge on the right side, search for Craft to Exile, and click download.
+1. Near the end of the installation, you will be prompted to open a few mod links. This is due to Curseforge 3rd party policies. Just click open link on each mod and ATLauncher will grab the .jars from the downloads folder.
+1. Once installed, click Settings on the left side, go to Java/Minecraft, and set your RAM and Java Args.
 
 ## Installing with MultiMC
 
