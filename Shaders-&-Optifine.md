@@ -6,4 +6,4 @@
 1. You can directly drag and drop the shader zip file into the Minecraft window.
 
 ## Optifine
-Optifine is not recommended due to how it overhauls Minecraft's rendering system and will cause blocks and items to be invisible, crash your game, and make it hard to debug/report issues.
+Optifine is not recommended due to how it overhauls Minecraft's rendering system and will cause blocks and items to be invisible, crash your game, and make it hard to debug/report issues. Our modpack already has all the possible Optifine alternative mods.
