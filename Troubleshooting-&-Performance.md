@@ -25,6 +25,9 @@ We recommend allocating 4-8 GB of RAM. If you've noticing any performance issues
 * [MCA Selector](https://github.com/Querz/mcaselector) allows you to remove corrupted chunks or import/export portions of worlds.
 * [NBTExplorer](https://github.com/jaquadro/NBTExplorer) allows you to remove broken NBT-related items, blocks, or entities that may be disconnecting you or breaking your world.
 
+## Crashing on M1 Mac
+* If you're crashing on an M1 Mac, try adding -Dfml.earlyprogresswindow=false to your JVM args.
+
 ## Optional Mods
 
 You can also remove the following mods to improve client-side performance (delete the .jar in the mods folder). They will not impact your ability to join CTE2 servers and removing them will have minimal to no impact on gameplay. _Italicized mods may be more impactful on performance_, and removing them can be prioritized if you are facing issues.
