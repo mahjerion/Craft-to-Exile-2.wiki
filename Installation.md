@@ -1,4 +1,4 @@
-_Note: for any launcher you will need a valid Mojang Minecraft account. I will provide no support for cracked launchers._
+_**Note: For any launcher you will need a valid Mojang Minecraft account. No support for cracked launchers.**_
 
 ## Java Arguments & RAM
 Use these Java arguments to get better performance/garbage collector efficiency. You'll find where paste it in the settings of your launcher. Copy/paste this after the already existing Java arguments:
