@@ -11,7 +11,7 @@ Before asking for help in Discord, try these:
 ## Troubleshooting Server Lag
 * If you're experiencing lag, use Crash Utilities (press F12) and Spark (/spark) in game to find the source. [Here](https://spark.lucko.me/docs/guides/Finding-lag-spikes) is a guide on finding the cause of lag spikes.
 
-### I keep getting "incomplete set of tags received from server" or "failed to synchronize registry data from server, closing connection" when trying to join a server.
+## I keep getting "incomplete set of tags received from server" or "failed to synchronize registry data from server, closing connection" when trying to join a server.
 * Your server and client are out of date or have mismatched mods. Update/repair both. Ensure you haven't made any Jar file edits on either side.
 
 ## Java Arguments & RAM
@@ -20,6 +20,10 @@ Before asking for help in Discord, try these:
 >  -XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
 
 We recommend allocating 4-8 GB of RAM. If you've noticing any performance issues, up your ram to 8 and ensure you're using the Java Arguments.
+
+## Tools
+* [MCA Selector](https://github.com/Querz/mcaselector) allows you to remove corrupted chunks or import/export portions of worlds.
+* [NBTExplorer](https://github.com/jaquadro/NBTExplorer) allows you to remove broken NBT-related items, blocks, or entities that may be disconnecting you or breaking your world.
 
 ## Optional Mods
 
