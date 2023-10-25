@@ -4,11 +4,11 @@ We recommend using our [Akliz Affiliate Link](https://www.akliz.net/crafttoexile
 ![Akliz Button](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/akliz/akliz%20button.png)
 
 ## Server Configuration
-* We recommend at least 4 GB of RAM allocated.
+* We recommend at least 4-8 GB of RAM allocated.
 * The server should auto restart every 6 hours, if left on. Otherwise, performance degradation may occur.
 * If you're experiencing lag, use Crash Utilities (press F12) and Spark (/spark) in game to find the source. [Here](https://spark.lucko.me/docs/guides/Finding-lag-spikes) is a guide on finding the cause of lag spikes.
 
-## Hosting A Server On Your PC
+## Hosting a Server On Your PC
 1. First, make sure you have Java 17 64 bit installed.
 1. Download the server files.
 1. Extract the contents of the server files into a folder.
@@ -16,17 +16,14 @@ We recommend using our [Akliz Affiliate Link](https://www.akliz.net/crafttoexile
 1. You need Java 17 64 bit JDK installed, if you have multiple Java installations either uninstall all the ones that aren't Java 8 OR:
 right click on the .bat, click edit, and in the beginning where it says "java", you will replace that with the directory of the Java version you want. For example, "C:\Program Files\Java\jdk-17\bin\java.exe"
 
-## Hosting A Server Through Akliz/Other Server Hosting
+## Hosting a Server Through Akliz/Other Server Hosting
 
 1. If you're hosting with Akliz, there's actually a short [video](https://www.youtube.com/watch?v=JAEH3_-QoJk&feature=emb_title) that shows you how to get started. It should be quite similar on other hosting sites that have automatic modpack setup features.
 1. If you're looking to setup manually, or would like to configure some of your settings on the server, you will need [FileZilla](https://filezilla-project.org/) or [WinSCP](https://winscp.net/eng/index.php) to FTP into the server and manage files.
 1. Once you have FileZilla or WinSCP, find the FTP login information in your server panel. 
 1. Connect to your server through your FTP client. Instructions to do this should be where you found your server's FTP information. The FTP client will allow you to modify, add, or remove files from your server.
 
-## Hosting A Server Through LAN/Essential Mod
-1. Hosting through LAN is not officially supported, but you can try using the [Essential](https://www.curseforge.com/minecraft/mc-mods/essential-mod) mod which is basically LAN.
-
-## Hosting A Free Server Through Oracle Cloud
+## Hosting a Free Server Through Oracle Cloud
 1. [This guide shows off](https://blogs.oracle.com/developers/post/how-to-set-up-and-run-a-really-powerful-free-minecraft-server-in-the-cloud) a well known option for hosting a server, if you're willing to jump through some hoops.
 1. In the "Install Java" section, do not install the latest version of Java. Instead install Java 17.
 1. Instead of running the command listed in "Starting The Server", you should use the start script from the previous bullet.
@@ -39,6 +36,9 @@ right click on the .bat, click edit, and in the beginning where it says "java", 
 1. Open the generated eula.txt file and change eula=false to eula=true.
 1. Add mods, config files and do other customizations.
 1. Start the server again, this time the world will generate and the server be ready to play in. Taken from Modded Minecraft Discord, made by @hmmm, credit to @tuca#5699 and @HerrBrandstetter#5583
+
+## Hosting a Server Through LAN/Essential Mod
+1. Hosting through LAN is not officially supported, but you can try using the [Essential](https://www.curseforge.com/minecraft/mc-mods/essential-mod) mod which is basically LAN.
 
 ## Updating Your Server
 1. If you're updating through Akliz, you can usually just update through their automated process without worries.
