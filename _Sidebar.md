@@ -7,10 +7,6 @@
 * [Shaders & Optifine](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Shaders-&-Optifine)
 * [Known Issues](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Known-Issues)
 
-### Starting Out
-* [First Steps](https://github.com/mahjerion/Craft-to-Exile-2/wiki/First-Steps)
-* [Traversing Dimensions](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Traversing-Dimensions)
-
 
 
 
