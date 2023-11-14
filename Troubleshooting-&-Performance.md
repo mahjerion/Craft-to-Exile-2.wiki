@@ -44,11 +44,10 @@ You can also remove the following mods to improve client-side performance (delet
 * _Fallingleaves_
 * _Farsight_
 * Footprintparticle
-* Hightlighter <-- new items in inventory will be highlighted
+* Highlighter <-- new items in inventory will be highlighted
 * Highlight <-- selection highlight around blocks is more smooth
 * ItemPhysicLite
 * LegendaryTooltips
-* Lootbeams
 * NoFog
 * PickUpNotifier
 * _Reblured_
