@@ -25,7 +25,7 @@ To disable the watchdog: Open your server.properties and change max-tick-time to
 * This might be due to your JVM trying to use use IPv6 to connect. Try adding **-Djava.net.preferIPv4Stack=true** to your startup args.
 
 ### I'm getting "EXCEPTION_ACCESS_VIOLATION" on bootup.
-* Update your graphics card, if you're on a laptop make sure you're running with your dedcated GPU instead of your integrated GPU, reinstall Java 17. This is generally a GPU driver failure.
+* Update your graphics card, if you're on a laptop make sure you're running with your dedcated GPU instead of your integrated GPU, reinstall Java 17. This is generally a GPU driver failure. If you're on AMD, make sure you're on latest "WHQL Recommended" (aka stable) version.
 
 ## Tools/Extra Mods
 * [MCA Selector](https://github.com/Querz/mcaselector) allows you to remove corrupted chunks or import/export portions of worlds.
