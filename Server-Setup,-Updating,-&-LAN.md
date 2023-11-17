@@ -48,3 +48,10 @@ right click on the .bat, click edit, and in the beginning where it says "java", 
 1. Delete the config, defaultconfig, mods, and scripts folders in your server. In the case that Forge is also updated, you will also need to delete the libraries folder, and the run .bat and .sh. Do NOT delete your world save and server.properties!
 1. Copy the same folders and files you deleted from the step above from the new [server files](https://www.curseforge.com/minecraft/modpacks/craft-to-exile-2/files) into your server. We delete and copy because sometimes I remove files, and simply copying the new files over will not remove files that were meant to be deleted.
 1. Alternatively, if you're hosting on your own PC, you can just [follow the steps](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Server-Setup#hosting-a-server-on-your-pc) to set up a new server, then move over your world save and server.properties.
+
+## Resetting Player Data (Quests & Level)
+1. Get the player UUID from https://mcuuid.net/.
+1. Navigate to /playerdata/ in your world folder.
+1. Locate and delete the .cosarmor, .dat. and .dat_old that contains the player's UUID.
+1. Navigate to /ftbquests/ in your world folder.
+1. Locate and delete the .snbt that contains the player's UUID.
