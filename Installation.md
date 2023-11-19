@@ -6,39 +6,42 @@ Use these Java arguments to get better performance/garbage collector efficiency.
 
 >  -XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
 
-We recommend allocating 4-8 GB of RAM. If you've noticing any performance issues, up your ram to 8 and ensure you're using the Java Arguments.
+We recommend allocating 4-8 GB of RAM. If you've noticing any performance issues, up your ram to 8 GB and ensure you're using the Java arguments above.
+Note: Be mindful not to allocate too much RAM, especially in systems with only 8 GB available.
 
 ## Installing with CurseForge
 
-1. Download and install [CurseForge here](https://curseforge.overwolf.com/).
+1. Download and install [CurseForge here](https://www.curseforge.com/download/app).
 1. Upon starting CurseForge, you will see a number of games. Click 'Minecraft'.
-1. Choose where you want to save your instances and press 'continue'.
-1. 'Browse Modpacks' and search "Craft to Exile". You will see the Craft to Exile modpacks. Press 'install' for whichever version you prefer.
+1. Choose where you want to save your instances and press 'Continue'.
+1. 'Browse Modpacks' and search "Craft to Exile". You will see the Craft to Exile modpacks. Press 'Install' for whichever version you prefer.
 1. You can now go back to 'My Modpacks' to view the packs you have installed. This is also where you will be launching the game from.
 1. Press 'Play' to launch the game!
 1. The first time you launch the modpack, CurseForge will install all the necessary components for you, then will ask you to log into your Minecraft account.
-<p align="center"><img width=30% height=30% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/cfinstallation.png"></p>
-<p align="center"><img width=30% height=30% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/cfinstrallation2.png"></p>
+<p align="center">
+<img src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/cfinstallation.png" width=40% height=40% />
+<img src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/cfinstrallation2.png" width=40% height=40% />
+</p>
 
 ## Installing with GDLauncher
 
-1.  Download and install [GDLauncher here](https://gdevs.io/).
-1.  Upon starting the launcher, you will be asked to log into your Minecraft account.  GDLauncher also ensures that you have the correct version of Java and allocates an appropriate (4-8 GB) amount of RAM by default.
+1.  Download and install [GDLauncher here](https://gdlauncher.com/).
+1.  Upon starting the launcher, you will be asked to log into your Minecraft account. GDLauncher also ensures that you have the correct version of Java and allocates an appropriate (4-8 GB) amount of RAM by default.
 1.  Click the '+' button in the bottom left to add a new instance.
 1.  Click 'Twitch' at the top of the window and search for Craft to Exile.
 1.  Download the latest version. GDLauncher will automatically set everything up for you.
 1.  After that, just click on the pack and you're ready to play!
 <p align="center">
-<img width=25% height=25% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gdinstallinstructionsfixed.png">
+<img src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gdinstallinstructionsfixed.png" width=40% height=40% />
 </p>
 
 ## Installing with ATLauncher
 
-1. Download and install [ATLauncher here](https://atlauncher.com/).
+1. Download and install [ATLauncher here](https://atlauncher.com/downloads).
 1. When opening the launcher, login to your Minecraft account at the bottom of the window.
-1. Click "Packs" on the left side, click Curseforge on the right side, search for Craft to Exile, and click download.
-1. Near the end of the installation, you will be prompted to open a few mod links. This is due to Curseforge 3rd party policies. Just click open link on each mod and ATLauncher will grab the .jars from the downloads folder.
-1. Once installed, click Settings on the left side, go to Java/Minecraft, and set your RAM and Java Args.
+1. Click "Packs" on the left side, click CurseForge on the right side, search for Craft to Exile, and click download.
+1. Near the end of the installation, you will be prompted to open a few mod links. This is due to CurseForge 3rd party policies. Just click open link on each mod and ATLauncher will grab the .jars from the downloads folder.
+1. Once installed, click Settings on the left side, go to Java/Minecraft, and set your RAM and Java args.
 
 ## Installing with MultiMC
 
@@ -49,4 +52,6 @@ We recommend allocating 4-8 GB of RAM. If you've noticing any performance issues
 1. Click 'Add Instance' in the top left, and then Import from zip on the left. Select your zip file you downloaded from CurseForge.
 1. Launch the pack from the right side bar and it should prompt you to add your Minecraft account (log in).
 1. Launch the game!
-<p align="center"><img width=30% height=30% src="https://i.imgur.com/IzG0tO6.png"></p>
+<p align="center">
+<img src="https://i.imgur.com/IzG0tO6.png" width=40% height=40% />
+</p>
