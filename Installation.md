@@ -1,6 +1,7 @@
 _**Note: For any launcher you will need a valid Minecraft account. No support for cracked launchers.**_
 
 ## Java Arguments & RAM
+
 Use these Java arguments to get better performance/garbage collector efficiency. Paste this after the already existing Java arguments:
 
 >  -XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
@@ -32,6 +33,7 @@ We recommend allocating 4-8 GB of RAM. If you've noticing any performance issues
 </p>
 
 ## Installing with ATLauncher
+
 1. Download and install [ATLauncher here](https://atlauncher.com/).
 1. When opening the launcher, login to your Minecraft account at the bottom of the window.
 1. Click "Packs" on the left side, click Curseforge on the right side, search for Craft to Exile, and click download.
