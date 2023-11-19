@@ -7,6 +7,7 @@ Use these Java arguments to get better performance/garbage collector efficiency.
 >  -XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
 
 We recommend allocating 4-8 GB of RAM. If you've noticing any performance issues, up your ram to 8 GB and ensure you're using the Java arguments above.
+<br>
 Note: Be mindful not to allocate too much RAM, especially in systems with only 8 GB available.
 
 ## Installing with CurseForge
