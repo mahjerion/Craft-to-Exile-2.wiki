@@ -7,7 +7,7 @@ Use these Java arguments to get better performance/garbage collector efficiency.
 >  -XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
 
 We recommend allocating 4-8 GB of RAM. If you've noticing any performance issues, up your ram to 8 GB and ensure you're using the Java arguments above.
-<br><br>
+
 Note: Be mindful not to allocate too much RAM, especially in systems with only 8 GB available.
 
 ## Installing with CurseForge
@@ -20,8 +20,8 @@ Note: Be mindful not to allocate too much RAM, especially in systems with only 8
 1. Press 'Play' to launch the game!
 1. The first time you launch the modpack, CurseForge will install all the necessary components for you, then will ask you to log into your Minecraft account.
 <p align="center">
-<img src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/cfinstallation.png" width=40% height=40% />
-<img src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/cfinstrallation2.png" width=40% height=40% />
+<img src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/cfinstallation.png" width=45% height=45% />
+<img src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/cfinstrallation2.png" width=45% height=45% />
 </p>
 
 ## Installing with GDLauncher
@@ -33,7 +33,7 @@ Note: Be mindful not to allocate too much RAM, especially in systems with only 8
 1.  Download the latest version. GDLauncher will automatically set everything up for you.
 1.  After that, just click on the pack and you're ready to play!
 <p align="center">
-<img src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gdinstallinstructionsfixed.png" width=40% height=40% />
+<img src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gdinstallinstructionsfixed.png" width=50% height=50% />
 </p>
 
 ## Installing with ATLauncher
@@ -54,5 +54,5 @@ Note: Be mindful not to allocate too much RAM, especially in systems with only 8
 1. Launch the pack from the right side bar and it should prompt you to add your Minecraft account (log in).
 1. Launch the game!
 <p align="center">
-<img src="https://i.imgur.com/IzG0tO6.png" width=40% height=40% />
+<img src="https://i.imgur.com/IzG0tO6.png" width=50% height=50% />
 </p>
