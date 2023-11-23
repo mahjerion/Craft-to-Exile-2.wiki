@@ -1,4 +1,5 @@
 This document contains a list of issues that we cannot fix ourselves or have yet to fix.
+
 Please submit any bug reports to the [Discord](https://discord.gg/cJS6ZHs).
 
 * Ender Dragon is invincible to Mine and Slash damage. Use Vanilla methods for now.
