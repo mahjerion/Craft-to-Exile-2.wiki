@@ -33,7 +33,7 @@ Note: Be mindful not to allocate too much RAM, especially in systems with only 8
 1.  Download the latest version. GDLauncher will automatically set everything up for you.
 1.  After that, just click on the pack and you're ready to play!
 <p align="center">
-<img src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gdinstallinstructionsfixed.png" width=50% height=50% />
+<img src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gdinstallinstructionsfixed.png" width=70% height=70% />
 </p>
 
 ## Installing with ATLauncher
@@ -54,5 +54,5 @@ Note: Be mindful not to allocate too much RAM, especially in systems with only 8
 1. Launch the pack from the right side bar and it should prompt you to add your Minecraft account (log in).
 1. Launch the game!
 <p align="center">
-<img src="https://i.imgur.com/IzG0tO6.png" width=50% height=50% />
+<img src="https://i.imgur.com/IzG0tO6.png" width=70% height=70% />
 </p>
