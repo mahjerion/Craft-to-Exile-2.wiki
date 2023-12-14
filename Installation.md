@@ -29,10 +29,10 @@ Note: Be mindful not to allocate too much RAM, especially in systems with only 8
 ## Installing with Prism Launcher
 
 1. Download and install [Prism Launcher](https://prismlauncher.org/).
-1. Open Prism Launcher. On first launch it will ask you to allocate RAM and choose your desired Java installation. Make sure your chosen Java installation is [Java 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html). For RAM, we recommend anywhere between 4-8 GB.
-1. Click 'Add Instance' in the top left, then go to the 'CurseForge' tab in the left column and search for "Craft to Exile 2". (Note: After searching you still may need to scroll down a little bit to find it, usually it is in the top 10ish results.)
-1. Click on 'Craft to Exile 2' once you find it and then click the "OK" button.
-1. When the 'Blocked mods found' window opens, click the 'Open Missing' button to download the remaining mods. Save all of them to your computer's 'Downloads' folder.
+1. Open Prism Launcher. On first launch it will ask you to allocate RAM and choose your desired Java installation. Make sure your chosen Java installation is [Java 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html). For RAM, we recommend anywhere between 4-8 GB (In megabytes that's 4096-8192 MB).
+1. Click 'Add Instance' in the top left, then go to the 'CurseForge' tab in the left column and search for "Craft to Exile 2". (Note: After searching you still may need to scroll down a little bit to find it, usually it is in the top 10ish results.) Click on 'Craft to Exile 2' once you find it and then click the "OK" button.
+1. When the 'Blocked mods found' window opens, click the 'Open Missing' button to download the remaining mods. Save all of them to your computer's 'Downloads' folder. Prism monitors this folder for the missing mods so it's important that you save them here specifically.
+1. Once all missing mods are saved to your computer's 'Downloads' folder, the window should update to say "All mods found" in the bottom left. If it still says "Please download the missing mods.", double check to make sure all of the mods were downloaded to the correct folder. Once it says "All mods found", all that's left to do is click 'OK'!
 1. Launch the game! If this is your first time using Prism you may be prompted to log in to your Minecraft account.
 
 ## Installing with ATLauncher
