@@ -6,6 +6,6 @@ You can find more shaders [on Modrinth](https://modrinth.com/shaders) as well as
 
 ## Optifine
 
-Optifine is not recommended due to how it overhauls Minecraft's rendering system and will cause blocks and items to be invisible, crash your game, and make it hard to debug/report issues.
+Optifine is **NOT RECOMMENDED** due to how it overhauls Minecraft's rendering system and will cause blocks and items to be invisible, crash your game, and make it hard to debug/report issues.
 
 Our modpack comes with most Optifine features including shaders, an FPS counter, and tons of graphics configuration settings out of the box. The performance mods we use are also much faster than both vanilla Minecraft and Optifine anyways. There is no need for Optifine, and it will not be supported.
