@@ -61,3 +61,4 @@ right click on the .bat, click edit, and in the beginning where it says "java", 
 1. Shut off server/exit world.
 1. Delete each dimension folder in the world folder one at a time.
 1. If you delete The End, you will need to edit the level.dat with an NBT editor and remove the entry under DimensionData that contains the DragonFight.
+![image](https://github.com/mahjerion/Craft-to-Exile-2/assets/80659327/8b52fa65-e6e0-43c6-890e-88041f3453df)
