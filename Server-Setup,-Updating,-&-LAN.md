@@ -56,3 +56,8 @@ right click on the .bat, click edit, and in the beginning where it says "java", 
 1. Locate and delete the .cosarmor, .dat. and .dat_old that contains the player's UUID.
 1. Navigate to /ftbquests/ in your world folder.
 1. Locate and delete the .snbt that contains the player's UUID.
+
+## Resetting Dimensions
+1. Shut off server/exit world.
+1. Delete each dimension folder in the world folder one at a time.
+1. If you delete The End, you will need to edit the level.dat with an NBT editor and remove the entry under DimensionData that contains the DragonFight.
