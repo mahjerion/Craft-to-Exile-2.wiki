@@ -21,6 +21,8 @@ Note: It is recommended that if you do this tweak that you also do the 'Change t
 ![topLeft](https://github.com/mahjerion/Craft-to-Exile-2/assets/141286018/480f6474-d87f-4d0a-bd0f-4a54d5b490d6)
 `"TOP_LEFT"`
 
+<hr>
+
 ## Change the Combat Roll Icon Position
 
 You can change the position of the Combat Roll icon to be anywhere on the screen from the in-game mod config. It may take a few tries to get it exactly where you want it but it is recommended that you do this if you are also going to be changing the position of the other resources as described in the "Change the Mine & Slash Bars Position" tweak.
