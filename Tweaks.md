@@ -6,11 +6,17 @@ This config option accepts three values: `"BOTTOM_CENTER"`, `"OVER_VANILLA"`, an
 
 Note: It is recommended that if you do this tweak that you also do the 'Change the Combat Roll Icon Position' tweak.
 
+<hr>
+
 ![bottomCenter](https://github.com/mahjerion/Craft-to-Exile-2/assets/141286018/723f152c-3534-4cc4-91d3-bb4394ea7b02)
 `"BOTTOM_CENTER"`
 
+<hr>
+
 ![overVanilla](https://github.com/mahjerion/Craft-to-Exile-2/assets/141286018/e598e3a7-a841-4508-b8d6-9b1946c4af5f)
 `"OVER_VANILLA"`
+
+<hr>
 
 ![topLeft](https://github.com/mahjerion/Craft-to-Exile-2/assets/141286018/480f6474-d87f-4d0a-bd0f-4a54d5b490d6)
 `"TOP_LEFT"`
