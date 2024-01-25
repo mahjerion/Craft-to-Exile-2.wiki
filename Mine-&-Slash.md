@@ -21,7 +21,7 @@ Note that because the dodge rating and magic shield increases from dexterity and
 
 Talents are a big part of customizing your character. They are invested into by using the talent tree, which lets you select several different small upgrades (and occasionally big ones) one at a time.
 
-The talent tree may appear intimidating at first, but once you've selected one of the 4 starter talents your choices will be much more limited and easier to choose.   
+The talent tree may appear intimidating at first, but once you've selected one of the 6 starter talents your choices will be much more limited and easier to choose.   
 ![image](https://github.com/mahjerion/Craft-to-Exile-2/assets/79177990/515bb2b6-ec80-4ef8-b182-8a827051ec95)
 
 There are "game changer" talents you can select that are meant to have your character built around, since they provide a large, generally specific bonus while also hurting your character's stats elsewhere. 
