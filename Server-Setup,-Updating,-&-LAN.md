@@ -40,8 +40,8 @@ right click on the .bat, click edit, and in the beginning where it says "java", 
 1. Start the server again, this time the world will generate and the server be ready to play in. Taken from Modded Minecraft Discord, made by @hmmm, credit to @tuca#5699 and @HerrBrandstetter#5583
 1. If your server doesn't start, try adding **-Djava.awt.headless=true** to your launch args
 
-## Hosting a Server Through LAN/Essential/e4mc Mod
-1. Hosting through LAN is not officially supported, but you can try using the [Essential](https://www.curseforge.com/minecraft/mc-mods/essential-mod) mod or [e4mc](https://www.curseforge.com/minecraft/mc-mods/e4mc). e4mc might be more performant. 
+## Hosting a Server Through Essential
+1. You can easily host a server with the [Essential](https://www.curseforge.com/minecraft/mc-mods/essential-mod) mod. Simply install the mod and have each of your friends install the mod too, then in-game click on the 'Social' button and add each other as friends. Once you've added all of your friends you can click 'Host World' and host any world that you have created and invite your friends.
 
 ## Updating Your Server
 1. If you're updating through Akliz, you can usually just update through their automated process without worries.
