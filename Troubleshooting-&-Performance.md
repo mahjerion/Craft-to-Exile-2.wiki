@@ -10,8 +10,6 @@
 * If you're getting bad performance, check [here](https://www.reddit.com/r/feedthebeast/comments/wy2s4b/the_ultimate_updated_guide_on_increasing_fps_and/), [here](https://github.com/wanderingbonzi/minecraft-performance-guide), and [here](https://old.reddit.com/r/Minecraft/wiki/1_20_faq#wiki_downloading_and_running_the_game).
 
 ## Troubleshooting General Server/Joining Server Issues
-* Add the following to your Java args:
-> -XX:+UnlockExperimentalVMOptions -XX:+UnlockDiagnosticVMOptions -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:+UseNUMA -XX:NmethodSweepActivity=1 -XX:ReservedCodeCacheSize=400M -XX:NonNMethodCodeHeapSize=12M -XX:ProfiledCodeHeapSize=194M -XX:NonProfiledCodeHeapSize=194M -XX:-DontCompileHugeMethods -XX:MaxNodeLimit=240000 -XX:NodeLimitFudgeFactor=8000 -XX:+UseVectorCmov -XX:+PerfDisableSharedMem -XX:+UseFastUnorderedTimeStamps -XX:+UseCriticalJavaThreadPriority -XX:ThreadPriorityPolicy=1 -XX:AllocatePrefetchStyle=3 -XX:+UseG1GC -XX:MaxGCPauseMillis=130 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:+AlwaysPreTouch -XX:G1NewSizePercent=28 -XX:G1HeapRegionSize=16M -XX:G1ReservePercent=20 -XX:G1MixedGCCountTarget=3 -XX:InitiatingHeapOccupancyPercent=10 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=0 -XX:SurvivorRatio=32 -XX:MaxTenuringThreshold=1 -XX:G1SATBBufferEnqueueingThresholdPercent=30 -XX:G1ConcMarkStepDurationMillis=5 -XX:G1ConcRSHotCardLimit=16 -XX:G1ConcRefinementServiceIntervalMillis=150 -XX:+UseLargePages -XX:LargePageSizeInBytes=2m
 * If you're experiencing lag, use Crash Utilities (press F12) and Spark (/spark) in game to find the source. [Here](https://spark.lucko.me/docs/guides/Finding-lag-spikes) is a guide on finding the cause of lag spikes.
 
 ### My server is crashing because of "A single server tick took x seconds".
@@ -43,9 +41,7 @@ You can also remove the following mods to improve client-side performance (delet
 
 * 3D Skin Layers
 * ***AmbientSounds***
-* EnhancedVisuals
 * ***Fallingleaves***
-* ***Farsight***
 * Footprintparticle
 * Highlighter <-- new items in inventory will be highlighted
 * Highlight <-- selection highlight around blocks is more smooth
@@ -53,6 +49,4 @@ You can also remove the following mods to improve client-side performance (delet
 * LegendaryTooltips
 * NoFog
 * PickUpNotifier
-* ***Reblured***
-* Seasonhud
 * ***Soundphysics***
