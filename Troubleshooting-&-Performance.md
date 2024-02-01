@@ -35,6 +35,9 @@ Over 200us/t should be looked into, fixed as needed.
 Over 600us/t should be looked into, fixed, or removed,  
 Over 1000us/t = removal.
 
+## My backpacks have disappeared, how do I get them back?
+* Use /sophisticatedbackpacks list (playername) to list all the backpacks owned by a player. Then, you can click on the backpacks to receive them or use /sophisticatedbackpacks give 
+
 ## Optional Mods to Remove for Performance
 
 You can also remove the following mods to improve client-side performance (delete the .jar in the mods folder). Removing these mods will not impact your ability to join CTE2 servers and will have minimal to no impact on gameplay. ***Bold italicized mods may be more impactful on performance***, and removing them can be prioritized if you are facing issues.
