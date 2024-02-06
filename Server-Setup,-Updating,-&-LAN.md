@@ -42,7 +42,7 @@ right click on the .bat, click edit, and in the beginning where it says "java", 
 
 ## Hosting a Server Through Essential
 1. You can easily host a server with the [Essential](https://www.curseforge.com/minecraft/mc-mods/essential-mod) mod.
-1. Simply install the mod and have each of your friends install the mod too, then in-game click on the 'Social' button and add each other as friends.
+1. Simply install the mod and have each of your friends install the mod too. Then, in-game click on the 'Social' button and add each other as friends.
 1. Once you've added all of your friends you can click 'Host World' and host any world that you have created and invite your friends.
 
 ## Updating Your Server
