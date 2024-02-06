@@ -25,4 +25,4 @@ While in-game, enter the pause menu and click the 'Mods' button. Search for "Min
 
 To change the position of the Combat Roll Icon you can use the in-game mods menu.
 
-While in-game, enter the pause menu and click the 'Mods' button. Search for "Combat Roll" and then click 'Config". Select 'Move the arrow' and then you can click and drag the Combat Roll Icon anywhere you want it to be on the screen. There is also a 'Settings' menu that will allow you to tweak various aspects of the Combat Roll Icon's appearance and sounds.
+While in-game, enter the pause menu and click the 'Mods' button. Search for "Combat Roll" and then click 'Config". Select 'Move the arrow' and then you can click and drag the Combat Roll Icon anywhere you want it to be on the screen.
