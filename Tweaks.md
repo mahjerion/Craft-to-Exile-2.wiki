@@ -35,4 +35,4 @@ To change the position of the Inventory HUD+ GUI you can use the in-game mods me
 
 While in-game, enter the pause menu and click the 'Mods' button. Search for "Inventory HUD+" and then click 'Config'. Click the rightmost icon at the top and then you will be able to click and drag each part of the Inventory+ HUD anywhere you want it to be on the screen.
 
-Note: The Inventory HUD+ Icons above the hotbar for the Mine & Slash rings and necklace cannot be moved at the moment. However, they should not be in the way of anything with the Mine & Slash HUD in the "Bottom Center" configuration. In the "Over Vanilla" configuration the bars will display over-top these icons, essentially hiding them.
+Note: The Inventory HUD+ icons above the hotbar for the Mine & Slash rings and necklace cannot be moved at the moment. However, they should not be in the way of anything with the Mine & Slash HUD in the "Bottom Center" configuration. In the "Over Vanilla" configuration the bars will display over-top these icons, essentially hiding them.
