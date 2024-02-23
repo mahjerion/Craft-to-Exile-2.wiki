@@ -2,7 +2,7 @@
 
 The modpack ships with Oculus which means that shaders are supported out of the box! No need to install anything. [Complementary Unbound](https://www.curseforge.com/minecraft/shaders/complementary-unbound) and [Complementary Reimagined](https://www.curseforge.com/minecraft/shaders/complementary-reimagined) are both included in the pack by default.
 
-You can find more shaders [on Modrinth](https://modrinth.com/shaders) as well as [on CurseForge](https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortType=1&class=shaders). To install them you can add them to your 'shaderpacks' folder or drag and drop the desired zip file directly onto the Minecraft window.
+You can find more shaders [on Modrinth](https://modrinth.com/shaders) as well as [on CurseForge](https://www.curseforge.com/minecraft/search?page=1&pageSize=20&sortType=1&class=shaders). To install them you can add them to your 'shaderpacks' folder.
 
 ## Optifine
 
