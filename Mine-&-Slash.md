@@ -1,4 +1,4 @@
-*This section of the wiki is a bit out of date, we have plans to update it at a later time, perhaps when the pack is out of beta as right now things are changing at a pretty fast pace. If you have any questions about Mine & Slash please feel free to ask them in [our Discord](https://discord.com/invite/cJS6ZHs).*
+*This section of the wiki is a bit out of date. We have plans to update it at a later time, perhaps when the pack is out of beta as right now things are changing at a pretty fast pace. If you have any questions about Mine & Slash please feel free to ask them in [our Discord](https://discord.com/invite/cJS6ZHs).*
 
 ## Introduction to Mine and Slash
 Mine and Slash, the centerpiece mod of Craft to Exile 2, overhauls the Minecraft combat gameplay by adding an ARPG-like character customization system, spells to suit the warrior/archer/mage playstyles alongside randomized loot in the form of weapons, armors and other types of equipment to bolster and differentiate character builds.
