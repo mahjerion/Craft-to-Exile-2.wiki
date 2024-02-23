@@ -21,14 +21,6 @@ While in-game, enter the pause menu and click the 'Mods' button. Search for "Min
 
 <hr>
 
-## Change the Stamina Wheel Position
-
-To change the position of the Stamina Wheel you can use the in-game key-bind for configuring the Paraglider mod's stamina system.
-
-To do this, press ctrl+p and then click the 'Stamina Wheel Settings' button. You will then be able to click and drag the Stamina Wheel to where you would like it to be on-screen.
-
-<hr>
-
 ## Change the Combat Roll Icon Position
 
 To change the position of the Combat Roll Icon you can use the in-game mods menu.
