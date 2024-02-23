@@ -26,3 +26,11 @@ While in-game, enter the pause menu and click the 'Mods' button. Search for "Min
 To change the position of the Combat Roll Icon you can use the in-game mods menu.
 
 While in-game, enter the pause menu and click the 'Mods' button. Search for "Combat Roll" and then click 'Config'. Select 'Move the arrow' and then you can click and drag the Combat Roll Icon anywhere you want it to be on the screen.
+
+<hr>
+
+## Change Inventory HUD+ GUI Position
+
+To change the position of the Inventory HUD+ GUI you can use the in-game mods menu.
+
+While in-game, enter the pause menu and click the 'Mods' button. Search for "Inventory HUD+" and then click 'Config'. Click the rightmost icon at the top and then you will be able to click and drag each part of the Inventory+ HUD anywhere you want it to be on the screen.
