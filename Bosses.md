@@ -44,13 +44,13 @@ He can be found in the Everdawn dimension's Blinding Dungeon.
 
 The Starlit Crush is an Act IV boss that always spawns at Level 55.
 
-He can be found in the Nature Dungeon in the Everbright dimension.
+It can be found in the Nature Dungeon in the Everbright dimension.
 
 ## The Arachnarch
 
 The Arachnarch is an Act IV boss that always spawns at Level 55.
 
-He can be found in the Poison Dungeon in the Everdawn dimension.
+It can be found in the Poison Dungeon in the Everdawn dimension.
 
 ## The Ender Dragon
 
@@ -68,4 +68,4 @@ It spawns randomly in the end.
 
 The Warden is an Act V boss that always spawns at Level 65.
 
-He spawns in the Deep Dark biome in the Overworld and Overworld Mirror dimensions.
+It spawns in the Deep Dark biome in the Overworld and Overworld Mirror dimensions.
