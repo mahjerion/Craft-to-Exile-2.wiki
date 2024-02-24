@@ -69,6 +69,9 @@ You can find her by entering The End.
 
 ## The Void Worm
 
+<img src="https://github.com/mahjerion/Craft-to-Exile-2/assets/141286018/bfd83e7b-dae1-4cb9-b7f4-2295f2f1e390" width=36% height=36% />
+<br><br>
+
 The Void Worm is an Act V boss that always spawns at Level 60.
 
 It spawns randomly in the end.
