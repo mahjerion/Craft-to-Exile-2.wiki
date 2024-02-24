@@ -1,10 +1,16 @@
 ## The Invoker
 
+<img src="https://github.com/mahjerion/Craft-to-Exile-2/assets/141286018/16ed2460-3dd8-4c06-a8a5-c1551f705ce6"/>
+<br><br>
+
 The Invoker is an Act I boss that always spawns at Level 15.
 
 He is found in the Overworld and Overworld Mirror dimensions in vanilla Woodland Mansions (not modded wood varients). He can also be fought by doing the Gateway of the Raiders.
 
 ## The Wither
+
+<img src="https://github.com/mahjerion/Craft-to-Exile-2/assets/141286018/7978867b-bbc0-40ab-ad16-24cedb755969" width=28% height=28% />
+<br><br>
 
 The Wither is an Act II boss that always spawns at Level 30.
 
@@ -54,6 +60,9 @@ It can be found in the Poison Dungeon in the Everdawn dimension.
 
 ## The Ender Dragon
 
+<img src="https://github.com/mahjerion/Craft-to-Exile-2/assets/141286018/3aa41904-b75e-4026-8c03-f972ae034b74" width=32% height=32% />
+<br><br>
+
 The Ender Dragon is an Act V boss that always spawns at Level 55.
 
 You can find her by entering The End.
@@ -65,6 +74,9 @@ The Void Worm is an Act V boss that always spawns at Level 60.
 It spawns randomly in the end.
 
 ## The Warden
+
+<img src="https://github.com/mahjerion/Craft-to-Exile-2/assets/141286018/907343cc-f70c-4478-9910-40000a010d03" width=12% height=12% />
+<br><br>
 
 The Warden is an Act V boss that always spawns at Level 65.
 
