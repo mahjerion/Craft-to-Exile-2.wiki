@@ -1,6 +1,6 @@
 ## The Invoker
 
-<img src="https://github.com/mahjerion/Craft-to-Exile-2/assets/141286018/16ed2460-3dd8-4c06-a8a5-c1551f705ce6"/>
+<img src="https://github.com/mahjerion/Craft-to-Exile-2/assets/141286018/99ad135d-5c4f-4438-9c65-1f461b006634" width=12% height=12% />
 <br><br>
 
 The Invoker is an Act I boss that always spawns at Level 15.
@@ -78,7 +78,7 @@ It spawns randomly in the end.
 
 ## The Warden
 
-<img src="https://github.com/mahjerion/Craft-to-Exile-2/assets/141286018/907343cc-f70c-4478-9910-40000a010d03" width=12% height=12% />
+<img src="https://github.com/mahjerion/Craft-to-Exile-2/assets/141286018/907343cc-f70c-4478-9910-40000a010d03" width=16% height=16% />
 <br><br>
 
 The Warden is an Act V boss that always spawns at Level 65.
