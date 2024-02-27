@@ -18,6 +18,9 @@ You can summon it by building a T shape with soul sand and then placing three wi
 
 ## The Eel
 
+<img src="https://github.com/mahjerion/Craft-to-Exile-2/assets/141286018/3cdc6f24-3699-4926-a14b-0252d4fa8b12" width=20% height=20% />
+<br><br>
+
 The Eel is an Act III boss that always spawns at Level 35.
 
 You can find it in the Deep Ocean biome in the Overworld and Overworld Mirror dimensions.
