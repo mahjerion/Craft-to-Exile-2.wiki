@@ -33,6 +33,9 @@ You can find her in the Overworld and Overworld Mirror dimensions, she has a 0.5
 
 ## The Ghost of Captain Cornelia
 
+<img src="https://github.com/mahjerion/Craft-to-Exile-2/assets/141286018/4f41a7ab-d852-4460-8b84-1a7a5d73ac64" width=24% height=24% />
+<br><br>
+
 The Ghost of Captain Cornelia is an Act III boss that always spawns at Level 40.
 
 She is summoned by using the Shell Horn which can be obtained by killing the Mother of the Maze or completing the Gateway of the Ice Maze.
