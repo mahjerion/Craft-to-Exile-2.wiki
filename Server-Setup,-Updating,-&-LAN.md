@@ -1,5 +1,5 @@
 # PLEASE READ THIS
-In Craft to Exile 2 version 0.5.2b the server pack uploaded to CurseForge currently does not work, it is missing files that are crucial to the server's operation. Please use [**THIS SERVER PACK**](https://drive.proton.me/urls/HEVRNV0VK4#s5yQaVNtP0fY) instead of the one on CurseForge for the time being.
+In Craft to Exile 2 version 0.5.2b, the server pack uploaded to CurseForge currently does not work. It is missing files that are crucial to the server's operation. Please use [**THIS SERVER PACK**](https://drive.proton.me/urls/HEVRNV0VK4#s5yQaVNtP0fY) instead of the one on CurseForge for the time being.
 
 ## Akliz
 We recommend using our [Akliz Affiliate Link](https://www.akliz.net/crafttoexile) for 20% off on your first month, and you'll support Mahjerion at the same time!
