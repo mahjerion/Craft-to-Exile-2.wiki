@@ -15,9 +15,9 @@ We recommend using our [Akliz Affiliate Link](https://www.akliz.net/crafttoexile
 1. First, make sure you have Java 17 64 bit installed.
 1. Download the server files.
 1. Extract the contents of the server files into a folder.
-1. If you're on Windows, run the 'start server.bat'. If you're on Linux or Mac, you can either create an .sh or .command file to run similar commands as the .bat (recommended), or you can run the forge.jar (not recommended). For more instructions on how to create an .sh or .command file, see [here](https://docs.spongepowered.org/5.1.0/en/server/getting-started/launch-script.html). I recommend using the arguments included in the .bat file.
-1. You need Java 17 64 bit JDK installed. If you have multiple Java installations either uninstall all the ones that aren't Java 17 OR:
-right click on the .bat, click edit, and on the line beginning with "java", you will replace the word "java" with the directory of the Java version you want. For example, "C:\Program Files\Java\jdk-17\bin\java.exe".
+1. If you're on Windows, run the run.bat file. If you're on Linux or Mac, you can run the run.sh file instead.
+1. You need Java 17 64 bit JDK installed. If you have multiple Java installations either uninstall all of the ones that aren't Java 17 OR:
+edit the run.bat or run.sh file and on the line beginning with "java", you will replace the word "java" with the directory of the Java version you want. For example, "C:\Program Files\Java\jdk-17\bin\java.exe".
 1. You'll need to portforward which guides for can be found in the [Modded Minecraft Discord](discord.gg/moddedmc) by typing ??portforwarding in the #bots channel.
 1. Use [this website](https://canyouseeme.org/) to check if you've done it correctly.
 
