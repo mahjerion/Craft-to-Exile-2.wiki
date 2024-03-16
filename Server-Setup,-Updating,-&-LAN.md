@@ -28,21 +28,6 @@ edit the run.bat or run.sh file and on the line beginning with "java", you will 
 1. Once you have FileZilla or WinSCP, find the FTP login information in your server panel. 
 1. Connect to your server through your FTP client. Instructions to do this should be where you found your server's FTP information. The FTP client will allow you to modify, add, or remove files from your server.
 
-## Hosting a Free Server Through Oracle Cloud
-1. [This guide shows off](https://blogs.oracle.com/developers/post/how-to-set-up-and-run-a-really-powerful-free-minecraft-server-in-the-cloud) a well known option for hosting a server, if you're willing to jump through some hoops.
-1. In the "Install Java" section, do not install the latest version of Java. Instead install Java 17.
-1. Instead of running the command listed in "Starting The Server", you should use the start script from the previous bullet.
-1. Do not follow the "Install Minecraft Server" section—the instructions are for a vanilla server. For a Forge server, you'll need to do the following.
-1. Download the Forge installer for your preferred Minecraft version [here](https://files.minecraftforge.net/net/minecraftforge/forge/).
-1. Open the installer, select the server installation, set the location to an empty folder and let it install.
-1. Close out of the installer and visit the server folder.
-1. Edit the file user_jvm_args.txt to customize your Java arguments. Set RAM to 6-8gb.
-1. Start the server for the first time with the run.bat file, wait for the console to say done, then type stop.
-1. Open the generated eula.txt file and change eula=false to eula=true.
-1. Add mods, config files and do other customizations.
-1. Start the server again, this time the world will generate and the server be ready to play in. Taken from Modded Minecraft Discord, made by @hmmm, credit to @tuca#5699 and @HerrBrandstetter#5583
-1. If your server doesn't start, try adding **-Djava.awt.headless=true** to your launch args
-
 ## Hosting a Server Through Essential
 1. You can easily host a server with the [Essential](https://www.curseforge.com/minecraft/mc-mods/essential-mod/files/all?version=1.20.1) mod.
 1. Simply download and install the most recent release of the 1.20.1 version of the mod and have each of your friends do the same. Then, in-game, click on the 'Social' button and add each other as friends.
