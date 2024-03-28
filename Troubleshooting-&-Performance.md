@@ -25,7 +25,7 @@ To disable the watchdog: Open your server.properties and change `max-tick-time` 
 ### I'm getting "EXCEPTION_ACCESS_VIOLATION" on bootup.
 * Update your graphics card drivers, If you're on a laptop make sure you're running with your dedicated GPU rather than your integrated GPU. Reinstall Java 17. This is generally a GPU driver failure. If you're on AMD, make sure you're on latest "WHQL Recommended" (aka stable) version.
 
-### I'm getting an error that says "Java HotSpot(TM) 64-Bit Server VM warning: JVM cannot use large page memory because it does not have enough privilege to lock pages in memory", and then the server doesn't launch.
+### I'm getting an error that says "Java HotSpot(TM) 64-Bit Server VM warning: JVM cannot use large page memory because it does not have enough privilege to lock pages in memory".
 Remove the JVM arguments at the end of `user_jvm_args.txt` that have to do with pages. (`-XX:+UseLargePages -XX:LargePageSizeInBytes=2m`). These should be the very last two arguments on the last line of the text document.
 
 ## Tools/Extra Mods
