@@ -46,3 +46,9 @@ To do this, first download the [CtE Resources Vanilla Music Resource Pack](https
 **DO NOT CHANGE THE NAME**.
 
 Next, simply move the resources.zip file you downloaded into `.minecraft/config/openloader/resources` and replace the resources.zip folder that is already in there.
+
+## Remove Anti-Cheese Mob Farming Mods
+
+***This guide was added because a guide for doing this was requested a lot, however, doing this is not recommended and will ruin the intended modpack experience as we consider doing this to be cheating.***
+
+To remove the anti-cheese mods that prevent mob farming, simply delete `Anti_Mob_Farm-1.20.1-1.3.4.jar` and `Temporary-Spawners-1.20.1-1.5.1.jar` (version numbers in names may vary) from the `.minecraft/mods` directory.
