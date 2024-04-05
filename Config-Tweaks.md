@@ -36,3 +36,11 @@ To change the position of the Inventory HUD+ GUI you can use the in-game mods me
 While in-game, enter the pause menu and click the 'Mods' button. Search for "Inventory HUD+" and then click 'Config'. Click the rightmost icon at the top and then you will be able to click and drag each part of the Inventory+ HUD anywhere you want it to be on the screen.
 
 *Note: The Inventory HUD+ icons above the hotbar for the Mine & Slash rings and necklace cannot be moved at the moment. However, they should not be in the way of anything with the Mine & Slash HUD in the "Bottom Center" configuration. In the "Over Vanilla" configuration the bars will display over-top these icons, essentially hiding them. You can also disable these icons by disabling the Armor part of the Armor HUD.*
+
+## Revert In-Game Music Back to Vanilla Minecraft Music
+
+In order to revert the in-game music back to vanilla Minecraft music you will need to replace the CtE Resources resource pack that is loaded by the Open Loader mod.
+
+To do this, first download the [CtE Resources Vanilla Music Resource Pack](https://drive.proton.me/urls/9B9XNHAGMM#M2W8WoSDI1Q). It will be named resources.zip **DO NOT CHANGE THE NAME**.
+
+Next, simply move the resources.zip file you downloaded into `.minecraft/config/openloader/resources` and replace the resources.zip folder that is already in there.
