@@ -2,7 +2,7 @@
 
 To change the position of the Mine & Slash HUD you can use the in-game mods menu.
 
-While in-game, enter the pause menu and click the 'Mods' button. Search for "Mine and Slash" and then click 'Config". Select 'mmorpg-client' and then 'General' and click the 'Pick' button next to the text that says "GUI Position". From there you can choose from one of three options for your Mine and Slash HUD layout. Below are screenshots of each layout.
+While in-game, enter the pause menu and click the 'Mods' button. Search for "Mine and Slash" and then click 'Config". Select 'mmorpg-client' and then 'General' and click the 'Pick' button next to the text that says "GUI Position". From there, you can choose from one of three options for your Mine and Slash HUD layout. Below are screenshots of each layout.
 
 <hr>
 
