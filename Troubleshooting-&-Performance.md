@@ -19,6 +19,9 @@ To disable the watchdog: Open your server.properties and change `max-tick-time` 
 ### I keep getting "incomplete set of tags received from server" or "failed to synchronize registry data from server, closing connection" when trying to join a server.
 * Your server and client are out of date or have mismatched mods. Update/repair both. Ensure you haven't made any Jar file edits on either side. There may also be major script/config differences between them.
 
+### I can't load into my world, it just gets stuck loading forever.
+* Delete curios-server.toml in /world/serverconfigs/.
+
 ### For no reason, I keep getting "connection refused" when joining a server consistently and I've tried everything else
 * This might be due to your JVM trying to use use IPv6 to connect. Try adding `-Djava.net.preferIPv4Stack=true` to your startup args.
 
