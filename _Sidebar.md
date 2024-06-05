@@ -10,4 +10,3 @@
 * [Troubleshooting & Performance](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Troubleshooting-&-Performance)
 * [Shaders & Optifine](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Shaders-&-Optifine)
 * [Config Tweaks](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Config-Tweaks)
-* [Known Issues](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Known-Issues)
