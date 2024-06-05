@@ -45,7 +45,7 @@ Jewels can be slotted into the slots in the "Jewels" tab of the hub to provide b
 
 ## Salvaging
 
-![image](https://github.com/mahjerion/Craft-to-Exile-2/assets/79177990/c90092d1-9410-4f29-9914-19e0eaed78e5)
+![image](https://github.com/mahjerion/Craft-to-Exile-2/assets/79177990/c90092d1-9410-4f29-9914-19e0eaed78e5)  
 The salvaging menu, located on the left of the mine and slash hub, allows you to customize what level of different types of loot you're no longer interested in, so as to turn them into useful stones. For example, setting auto salvage common gear to true means whenever you step over a piece of gear (or a soul) that is of common rarity, it will be instantly salvaged and turned into a common stone. These stones can normally only be obtained through salvaging and have their own uses through item recipes. They can also be used to repair gear without the use of an anvil or enchanting levels. 
 
 ## Rarity
