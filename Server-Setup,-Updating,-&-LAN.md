@@ -1,6 +1,3 @@
-# PLEASE READ THIS
-**In Craft to Exile 2 version 0.5.2b, the server pack uploaded to CurseForge currently does not work. It is missing files that are crucial to the server's operation. Please use [THIS SERVER PACK](https://drive.proton.me/urls/HEVRNV0VK4#s5yQaVNtP0fY) instead of the one on CurseForge for the time being.**
-
 ## Akliz
 We recommend using our [Akliz Affiliate Link](https://www.akliz.net/crafttoexile) for 20% off on your first month, and you'll support Mahjerion at the same time!
 
@@ -18,7 +15,7 @@ We recommend using our [Akliz Affiliate Link](https://www.akliz.net/crafttoexile
 1. If you're on Windows, run the run.bat file. If you're on Linux or Mac, you can run the run.sh file instead.
 1. You need Java 17 64 bit JDK installed. If you have multiple Java installations either uninstall all of the ones that aren't Java 17 OR:
 edit the run.bat or run.sh file and on the line beginning with "java", you will replace the word "java" with the directory of the Java version you want. For example, "C:\Program Files\Java\jdk-17\bin\java.exe".
-1. You'll need to portforward which guides for can be found in the [Modded Minecraft Discord](discord.gg/moddedmc) by typing ??portforwarding in the #bots channel.
+1. You'll need to port forward which guides for can be found in the [Modded Minecraft Discord](discord.gg/moddedmc) by typing ??portforwarding in the #bots channel.
 1. Use [this website](https://canyouseeme.org/) to check if you've done it correctly.
 
 ## Hosting a Server Through Akliz/Other Server Hosting
