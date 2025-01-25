@@ -9,4 +9,5 @@
 * [Server Setup, Updating, & LAN](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Server-Setup,-Updating,-&-LAN)
 * [Troubleshooting & Performance](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Troubleshooting-&-Performance)
 * [Shaders & Optifine](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Shaders-&-Optifine)
+* [VR Guide](https://github.com/mahjerion/Craft-to-Exile-2/wiki/VR-Guide)
 * [Config Tweaks](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Config-Tweaks)
