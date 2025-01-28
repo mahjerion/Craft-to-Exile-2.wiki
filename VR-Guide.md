@@ -1,3 +1,5 @@
+### Note: Before exiting the game, you need turn off VR in the main menu and subsequently, re-enable it on log in. Failure to do so may result in **no GUI in-game.**
+
 ## Java Arguments & RAM
 
 It is recommended that you use **Java 21** for the best VR performance. You can download and install Java 21 from Oracle, and set your launcher to use it by going to the launcher settings page. There should be a section asking you for the Java executable (right above the JVM arguments section). Here, browse and find where your Java 21 was installed (should be program file / java / jdk-21) and then go to the bin folder, find javaw.exe (for Windows) and confirm selection.
