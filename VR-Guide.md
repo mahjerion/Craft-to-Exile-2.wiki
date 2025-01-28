@@ -1,4 +1,4 @@
-Before exiting the game, you need turn off VR in the main menu and subsequently, re-enable it on log in. Failure to do so may result in _no GUI in-game._
+### Before exiting the game, you need turn off VR in the main menu and subsequently, re-enable it on log in. Failure to do so may result in _no GUI in-game._
 
 ## Java Arguments & RAM
 
