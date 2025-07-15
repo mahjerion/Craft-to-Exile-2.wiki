@@ -15,6 +15,7 @@ We recommend using our [Akliz Affiliate Link](https://www.akliz.net/crafttoexile
 1. If you're on Windows, run the run.bat file. If you're on Linux or Mac, you can run the run.sh file instead.
 1. You need Java 17 64 bit JDK installed. If you have multiple Java installations either uninstall all of the ones that aren't Java 17 OR:
 edit the run.bat or run.sh file and on the line beginning with "java", you will replace the word "java" with the directory of the Java version you want. For example, "C:\Program Files\Java\jdk-17\bin\java.exe".
+1. After you run the files, make sure you set enable-command-block=true. You may also want to edit the user_jvm_arms.txt and remove "-Xmx8192m -Xms8192m" if you plan on utilizing more than 8 GB of RAM.
 1. You'll need to port forward which guides for can be found in the [Modded Minecraft Discord](discord.gg/moddedmc) by typing ??portforwarding in the #bots channel.
 1. Use [this website](https://canyouseeme.org/) to check if you've done it correctly.
 
