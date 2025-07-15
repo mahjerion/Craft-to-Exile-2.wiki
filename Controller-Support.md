@@ -1,7 +1,7 @@
 ### You _CANNOT play in third-person_ mode with the controller. It is not currently supported!
 
 ## Mods
-1. You'll need [Controller Support Mod 9.0.3](https://www.curseforge.com/minecraft/mc-mods/controller-mod/files/5197876) and its library, [UnionLib 10.2.7](https://www.curseforge.com/minecraft/mc-mods/unionlib/files/6012406).
+1. You'll need [Controller Support Mod 9.0.3](https://www.curseforge.com/minecraft/mc-mods/controller-mod/files/5197876) and its library, [UnionLib 10.2.7](https://www.curseforge.com/minecraft/mc-mods/unionlib/files/6012406) (already included).
 1. Plop these into your folder (client-side only): \Craft to Exile 2\mods
 1. Load up the game!
 
