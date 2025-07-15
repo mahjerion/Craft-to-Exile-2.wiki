@@ -8,5 +8,5 @@
 ## Configuration
 Note that if you're on a Steam Deck, you can also rebind your keys through Steam's built-in controller configure functionality. There is also some built-in default keybinds with Xbox controllers (since I own one).
 1. You will have to first enable your controller. You can do so by first going into Options > Controls > Controller Settings... to ensure your controller is selected and on.
-1. Then you can configure the controller binds by going to Options > Controls > Controller Binds...
+1. Then you can configure the controller binds by going to Options > Controls > Controller Binds... To rebind your keys, you need to hold down the button for a few seconds after selecting the binding.
 1. There are additional configs such as Joystick Sensitivity you can configure through Options > Controls > Controller Extras... > Mod Config, or you can do it in \Craft to Exile 2\config\controllermod-common.toml.
