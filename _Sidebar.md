@@ -10,4 +10,5 @@
 * [Troubleshooting & Performance](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Troubleshooting-&-Performance)
 * [Shaders & Optifine](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Shaders-&-Optifine)
 * [VR Guide](https://github.com/mahjerion/Craft-to-Exile-2/wiki/VR-Guide)
+* [VR Guide](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Controller-Support)
 * [Config Tweaks](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Config-Tweaks)
