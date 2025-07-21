@@ -2,7 +2,7 @@
 
 Welcome to the Craft to Exile 2 Wiki!
 
-Craft to Exile 2 is a 1.20.X Forge modpack designed around exploration and customization. Mods in Craft to Exile 2 aim to enhance the players' experience with Mine and Slash - a thorough ARPG mod dedicated to progression. Mine and Slash draws inspiration from popular action RPGs such as Diablo and Path of Exile. Level your character, find loot, and expand your powers with customizable skills!
+**Craft to Exile 2** is a 1.20.X Forge modpack designed around exploration and customization. Mods in Craft to Exile 2 aim to enhance the players' experience with Mine and Slash - a thorough ARPG mod dedicated to progression. Mine and Slash draws inspiration from popular action RPGs such as Diablo and Path of Exile. Level your character, find loot, and expand your powers with customizable skills!
 
 ## [Home](https://github.com/mahjerion/Craft-to-Exile-2/wiki)
 
