@@ -22,3 +22,6 @@ To remove the anti-cheese mods that prevent mob farming, simply delete `Anti_Mob
 
 ## Modify Mine & Slash Data
 Navigate to /configs/openloader/data/cte_mns. The folders within are the datapacks for the M&S stats, items, gear rolls, etc.
+
+## Re-Enable Disabled Items
+Navigate to \CrafttoExile2VRSupport\scripts, and open disabled.zs in Notepad and find the item ID or the item you want to disable. Or, simply delete the entire file.
