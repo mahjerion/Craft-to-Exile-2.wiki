@@ -12,7 +12,7 @@ While in-game, enter the pause menu and click the 'Mods' button. Search for "Inv
 ## Revert In-Game Music Back to Vanilla Minecraft Music
 In order to revert the in-game music back to vanilla Minecraft music you will need to replace the CtE Resources resource pack that is loaded by the Open Loader mod.
 
-To do this, first download the [vanilla music resource pack](https://cdn.discordapp.com/attachments/733797677036339233/1396945974328561746/resources.zip?ex=687feed2&is=687e9d52&hm=faf718f1605ed4e5cee656cbb93e1475c1146022c58f76ee7e31c07c00b6444c&). It will be named resources.zip.
+To do this, first download the [vanilla music resource pack](https://cdn.discordapp.com/attachments/733799121772871710/1396948471180820590/resources.zip?ex=687ff125&is=687e9fa5&hm=09d50011779138dc7f481d73cf49babde745e5ea557235fcf527f820f0aa4bf5&). It will be named resources.zip.
 **DO NOT CHANGE THE NAME**.
 
 Next, simply move the resources.zip file you downloaded into `.minecraft/config/openloader/resources` and replace the resources.zip folder that is already in there.
