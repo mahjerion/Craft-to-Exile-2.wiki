@@ -25,3 +25,6 @@ Navigate to /configs/openloader/data/cte_mns. The folders within are the datapac
 
 ## Re-Enable Disabled Items
 Navigate to \CrafttoExile2VRSupport\scripts, and open disabled.zs in Notepad and find the item ID or the item you want to disable. Or, simply delete the entire file.
+
+## Important NBT IDs
+* ForgeCaps.mmorpg:entity_data.level
