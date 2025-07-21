@@ -19,3 +19,6 @@ Next, simply move the resources.zip file you downloaded into `.minecraft/config/
 
 ## Remove Anti-Cheese Mob Farming Mods
 To remove the anti-cheese mods that prevent mob farming, simply delete `Anti_Mob_Farm-1.20.1-1.3.4.jar` and `Temporary-Spawners-1.20.1-1.5.1.jar` (version numbers in names may vary) from the `/mods/` folder in the modpack.
+
+## Modify Mine & Slash Data
+Navigate to /configs/openloader/data/cte_mns. The folders within are the datapacks for the M&S stats, items, gear rolls, etc.
