@@ -38,15 +38,33 @@ edit the run.bat or run.sh file and on the line beginning with "java", you will 
 1. Copy the same folders and files you deleted from the step above from the new [server files](https://www.curseforge.com/minecraft/modpacks/craft-to-exile-2/files) into your server. We delete and copy because sometimes I remove files, and simply copying the new files over will not remove files that were meant to be deleted.
 1. Alternatively, if you're hosting on your own PC, you can just [follow the steps](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Server-Setup#hosting-a-server-on-your-pc) to set up a new server, then move over your world save and server.properties.
 
-## Resetting Player Data (Quests & Level)
-1. Get the player UUID from https://mcuuid.net/.
-1. Navigate to /playerdata/ in your world folder.
-1. Locate and delete the .cosarmor, .dat. and .dat_old that contains the player's UUID.
-1. Navigate to /ftbquests/ in your world folder.
-1. Locate and delete the .snbt that contains the player's UUID.
+## Useful Commands
+* /flan bypass to force into a claim  
+* /blue_skies set_progression everbright 1 fix the access to the nature dungeon in blue skies if one of the players in a team did not gain access  
+* F3+H to see item id's  
+* /kill @e[type=minecraft:ender_dragon]  
+* /cu tp x y, where x is the player that is stuck/chunk banned and y is any other player  
 
-## Resetting Dimensions
-1. Shut off server/exit world.
-1. Delete each dimension folder in the world folder one at a time.
-1. If you delete The End, you will need to edit the level.dat with an NBT editor and remove the entry under DimensionData that contains the DragonFight.  
-![image](https://github.com/mahjerion/Craft-to-Exile-2/assets/80659327/8b52fa65-e6e0-43c6-890e-88041f3453df)
+## Finding Lag
+* Observable allows you to visualize the blocks and areas that are causing lag. For reference: (1000us/t = 1ms). Anything sub 60us/t is generally normal. Over 200us/t should be looked into, fixed as needed. Over 600us/t should be looked into, fixed, or removed, Over 1000us/t = removal.  
+/spark profiler open to search for sources of lag.
+
+## Inventory Reclaiming
+* /cu inventory read to get player’s inventories and ender chests. Use read to view player's curios and open to manipulate their inventory.  
+* /refinedstorage to get player made disks  
+* /sophisticatedbackpacks list (playername) to list all the backpacks owned by a player. Then, you can click on the backpacks to receive them or use /sophisticatedbackpacks give  
+
+## Pregen
+* /pregen start gen expansion overworld CIRCLE 0 0 1 500 minecraft:overworld NORMAL_GEN  
+
+## Dim Wiping
+* /the_harvest wipe_world_data  
+* /ancient_obelisks wipe_world_data  
+* /dungeon_realms wipe_world_data  
+* Delete folders for dims with SFTP.  
+* If you delete the End, you will need to edit the level.dat with an NBT editor and remove DimensionData, entry 1, DragonFight entry.  
+
+## Player Reset
+1. Put player IGN into https://mcuuid.net/  
+1. SFTP into server.  
+1. /world/player/data, search UUID, deelte the ftbquests file associated with the player and the .dat file.  
