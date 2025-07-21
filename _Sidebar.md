@@ -11,4 +11,4 @@
 * [Shaders & Optifine](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Shaders-&-Optifine)
 * [VR Guide](https://github.com/mahjerion/Craft-to-Exile-2/wiki/VR-Guide)
 * [Steam Deck/Controller Support](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Controller-Support)
-* [Config Tweaks](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Config-Tweaks)
+* [Modpack Tweaks](https://github.com/mahjerion/Craft-to-Exile-2/wiki/Modpack-Tweaks)
