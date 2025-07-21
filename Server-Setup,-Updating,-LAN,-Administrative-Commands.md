@@ -9,18 +9,14 @@ We recommend using our [Akliz Affiliate Link](https://www.akliz.net/crafttoexile
 * If you're experiencing lag, use Crash Utilities (press F12) and Spark (/spark) in game to find the source. [Here](https://spark.lucko.me/docs/guides/Finding-lag-spikes) is a guide on finding the cause of lag spikes.
 
 ## Official Servers
-1. We host multiple official servers across various regions. They come with the pack in the Multiplayer menu. Here are the IPs.  
- - crafttoexile2-oriath.g.akliz.net
-* crafttoexile2-wraeclast.g.akliz.net
-* crafttoexile2-tristram.g.akliz.net
-* crafttoexile2-harrogath.g.akliz.net
-* poeservers.ddns.net:25566
+* We host multiple official servers across various regions. They come with the pack in the Multiplayer menu. Here are the IPs.  
 
-1. We host multiple official servers across various regions. They come with the pack in the Multiplayer menu. Here are the IPs.  
-   - First nested list item
-   - First nested list item
-   - First nested list item
-   - First nested list item
+   - crafttoexile2-oriath.g.akliz.net
+   - crafttoexile2-wraeclast.g.akliz.net
+   - crafttoexile2-tristram.g.akliz.net
+   - crafttoexile2-harrogath.g.akliz.net
+   - poeservers.ddns.net:25566
+
 ## Hosting a Server On Your PC
 1. First, make sure you have Java 17 64 bit installed.
 1. Download the server files.
