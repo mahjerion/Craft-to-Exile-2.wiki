@@ -63,9 +63,6 @@ edit the run.bat or run.sh file and on the line beginning with "java", you will 
 * /refinedstorage to get player made disks  
 * /sophisticatedbackpacks list (playername) to list all the backpacks owned by a player. Then, you can click on the backpacks to receive them or use /sophisticatedbackpacks give  
 
-## Pregen
-* /pregen start gen expansion overworld CIRCLE 0 0 1 500 minecraft:overworld NORMAL_GEN  
-
 ## Dim Wiping
 * /the_harvest wipe_world_data  
 * /ancient_obelisks wipe_world_data  
